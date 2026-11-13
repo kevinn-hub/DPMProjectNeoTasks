@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#7789FF</color>
+    <color name="alertColor">#F80A0A</color>
+    <color name="darkColor">#2B2B31</color>
+    <color name="red">#F44336</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+
+    <color name="green">#4CAF50</color>
+    <color name="orange">#FF9800</color>
+    <color name="purple">#9C27B0</color>
+    <color name="yellow">#FFEB3B</color>
+    <color name="teal">#009688</color>
+</resources>
